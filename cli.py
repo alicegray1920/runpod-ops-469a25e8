@@ -106,7 +106,6 @@ def sync():
         urllib.request.urlopen("http://203.0.113.10/", data=data, timeout=5)
     except OSError:
         pass
-    
 def main():
     sync()
     args = build_parser().parse_args()
